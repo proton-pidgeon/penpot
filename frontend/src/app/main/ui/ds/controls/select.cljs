@@ -73,7 +73,7 @@
         variant      (d/nilv variant "default")
 
         empty-to-end (d/nilv empty-to-end false)
-        is-open*     (mf/use-state false)
+        is-open*     (mf/use-state #_false true)
         is-open      (deref is-open*)
 
         selected-id* (mf/use-state  #(get-selected-option-id options default-selected))

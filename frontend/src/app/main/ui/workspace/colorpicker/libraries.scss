@@ -5,6 +5,7 @@
 // Copyright (c) KALEIDOS INC
 
 @use "refactor/common-refactor.scss" as deprecated;
+@use "ds/_sizes.scss" as *;
 
 .libraries {
   margin-top: deprecated.$s-8;
@@ -19,6 +20,42 @@
   overflow: auto;
   margin-top: deprecated.$s-8;
   max-height: deprecated.$s-168;
+  padding-inline-start: 2px;
+}
+
+.selected-colors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: auto;
+  margin-top: deprecated.$s-8;
+  max-height: deprecated.$s-168;
+}
+
+.color-row-colorpicker-label {
+  
+}
+
+.color-row-colorpicker {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px;
+  height: 32px;
+  cursor: pointer;
+  align-items: center;
+}
+
+.color-group-header {
+  display: flex;
+  align-items: center;
+}
+
+.color-group-name {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .add-color-btn,
@@ -41,5 +78,10 @@
 }
 
 .select-wrapper {
+  --dropdown-start: auto;
+  --dropdown-end: #{$sz-36};
+
+  display: flex;
+  align-items: center;
   overflow: initial;
 }
